@@ -1,0 +1,5 @@
+build
+/fizz-server
+fizz.db
+monitoring/data
+tmp

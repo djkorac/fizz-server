@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 5s # Scrape frequently for real-time WebSocket monitoring
+
+scrape_configs:
+  - job_name: "fizz-server"
+    metrics_path: "/metrics"
+    static_configs:
+      - targets: ["host.docker.internal:9091"]
